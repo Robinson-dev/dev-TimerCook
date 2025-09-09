@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:timer_cook/models/timer_model.dart';
 import 'package:timer_cook/utils/formatters.dart';
 
+
 class TimerCard extends StatelessWidget{
 
 final TimerModel timer;

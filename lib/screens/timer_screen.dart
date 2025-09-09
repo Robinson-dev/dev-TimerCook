@@ -1,4 +1,3 @@
-import 'dart:async';
 import "package:flutter/material.dart";
 import 'package:timer_cook/models/timer_model.dart';
 import 'package:timer_cook/widgets/timer_card.dart';
